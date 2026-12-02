@@ -1,0 +1,17 @@
+# ── 口令与运行时数据（绝不入库）──
+token.txt
+data/
+*.pyc
+__pycache__/
+
+# ── 题库与考试资料：本仓库只放软件，不收录任何题目 ──
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pdf
+*.csv
+
+# ── 系统文件 ──
+.DS_Store
+Thumbs.db
